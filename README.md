@@ -14,6 +14,7 @@
 ![Fable](https://img.shields.io/badge/Fable-378BBA?style=for-the-badge&logo=fsharp&logoColor=white)
 ![Feliz](https://img.shields.io/badge/Feliz-454545?style=for-the-badge)
 ![Elmish](https://img.shields.io/badge/Elmish-454545?style=for-the-badge)
+![Bulma](https://img.shields.io/badge/Bulma-00D1B2?style=for-the-badge&logo=bulma&logoColor=white)
 ![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
